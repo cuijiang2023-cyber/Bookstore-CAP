@@ -1,0 +1,11 @@
+book_ID,ID,number,createdAt,createdBy,modifiedAt,modifiedBy
+2510016c-e827-4c1a-b8f8-4e01d7111ccf,11733129-1c48-4126-b901-23872e11a2c1,39,2001-06-21T00:00:00.000Z,createdBy.6zhc9@example.com,2009-11-17T00:00:00.000Z,modifiedBy.6zhc9@example.net
+2510016c-e827-4c1a-b8f8-4e01d7111ccf,11733130-64a8-4b70-b6f7-d1346b2e2c50,33,2007-02-17T00:00:00.000Z,createdBy.6zhca@example.net,2017-02-15T00:00:00.000Z,modifiedBy.6zhca@example.com
+25100215-1ea9-4508-bc2b-f3b339102af9,28340674-8a7e-43b2-98e2-3a14142425ea,21,2018-04-03T00:00:00.000Z,createdBy.gvfsy@example.com,2005-07-05T00:00:00.000Z,modifiedBy.gvfsy@example.org
+25100215-1ea9-4508-bc2b-f3b339102af9,28340675-08f2-4a53-9d99-fee632d8bcaf,23,2020-03-16T00:00:00.000Z,createdBy.gvfsz@example.org,2022-03-26T00:00:00.000Z,modifiedBy.gvfsz@example.org
+2510038d-7dfb-45ad-bf01-87b5c71ea6b3,18446484-e279-4052-9883-78ef87572043,41,2017-10-11T00:00:00.000Z,createdBy.azdec@example.org,2023-12-08T00:00:00.000Z,modifiedBy.azdec@example.net
+2510038d-7dfb-45ad-bf01-87b5c71ea6b3,18446485-5515-411c-9dc5-c8095b5abb52,66,2019-08-18T00:00:00.000Z,createdBy.azded@example.com,2021-09-11T00:00:00.000Z,modifiedBy.azded@example.net
+25100419-444f-430a-9ccd-8390495b3fc3,14315537-6e9e-4882-91de-5033514ece2f,36,2002-08-28T00:00:00.000Z,createdBy.8itxt@example.net,2023-04-04T00:00:00.000Z,modifiedBy.8itxt@example.com
+25100419-444f-430a-9ccd-8390495b3fc3,14315538-45ad-4321-bdb2-8153c855a347,87,2007-11-15T00:00:00.000Z,createdBy.8itxu@example.net,2018-10-05T00:00:00.000Z,modifiedBy.8itxu@example.net
+25100593-7b1c-43c1-bcbe-a9d0449d3339,550175ad-c456-4823-a067-9a26b90bf83d,95,2004-07-21T00:00:00.000Z,createdBy.bsin@example.net,2000-01-13T00:00:00.000Z,modifiedBy.bsin@example.org
+25100593-7b1c-43c1-bcbe-a9d0449d3339,550176cf-a2fd-41e0-aae5-0ad70ff10149,98,2016-11-25T00:00:00.000Z,createdBy.bsio@example.com,2019-10-16T00:00:00.000Z,modifiedBy.bsio@example.com
